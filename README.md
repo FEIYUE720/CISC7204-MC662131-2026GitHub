@@ -1,0 +1,33 @@
+# CISC7204 — Coursework Repository
+
+Work for **CISC7204 Data Visualization** (University of Macau, 2026), kept on separate branches so each
+assignment can be inspected on its own.
+
+**Student:** MC662131 · Fei Yue (费越 / FEIYUE)
+
+## Where the assignments are
+
+| Assignment | Branch | Direct link |
+|---|---|---|
+| **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | `cisc7204-Assgn01-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
+| **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | `cisc7204-Assgn02-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
+
+## Semester (pair) project
+
+*Breathing Unequal* — has New York City's air-quality improvement reached every neighbourhood?
+Fifteen years of PM2.5 across the city's 59 community districts:
+
+<https://github.com/FEIYUE720/breathing-unequal>
+
+## Portfolio
+
+Website: <https://feiyue720.github.io/data-science-portfolio/>
+
+## Notes
+
+- `main` holds only this index; the assignment files live on the two branches above, because each
+  assignment was uploaded as its own submission snapshot.
+- Every notebook is stored with its outputs, so results are readable directly in the GitHub viewer.
+- Data used by the notebooks is included beside them (or inside the zip packages) so the analyses can be
+  re-run offline.
+- No credentials, personal data or restricted material is stored in this repository.
