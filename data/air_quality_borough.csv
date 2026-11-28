@@ -1,0 +1,911 @@
+unique_id,indicator_id,name,measure,measure_info,geo_type_name,geo_join_id,geo_place_name,time_period,start_date,data_value
+130440,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,10.3
+130441,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,0.8
+130442,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,50.6
+130443,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,4,Queens,2013,2013-01-01T00:00:00.000,2.2
+130444,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,0.1
+130728,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,1,Bronx,2005,2005-01-01T00:00:00.000,2.8
+130729,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2005,2005-01-01T00:00:00.000,2.8
+130730,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2005,2005-01-01T00:00:00.000,4.7
+130731,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,4,Queens,2005,2005-01-01T00:00:00.000,1.9
+130732,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2005,2005-01-01T00:00:00.000,1.6
+130776,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,1,Bronx,2005,2005-01-01T00:00:00.000,3.3
+130777,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2005,2005-01-01T00:00:00.000,3
+130778,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2005,2005-01-01T00:00:00.000,4.3
+130779,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,4,Queens,2005,2005-01-01T00:00:00.000,2.7
+130780,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2005,2005-01-01T00:00:00.000,2.3
+130782,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,76.5
+130783,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,67.8
+130784,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,64
+130785,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,54.8
+130786,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,70.7
+130830,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,212.5
+130831,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,99.3
+130832,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,179.4
+130833,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,80.8
+130834,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,55.3
+130926,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,30.8
+130927,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,19.6
+130928,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,18.3
+130929,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,15.7
+130930,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,17.5
+130974,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,31.3
+130975,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,29.3
+130976,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,22.4
+130977,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,21.8
+130978,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,25.2
+131022,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,3.9
+131023,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,5.6
+131024,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,3.9
+131025,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,4.8
+131026,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,7.8
+131070,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,136.1
+131071,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,79
+131072,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,120.1
+131073,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,65.7
+131074,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,49.9
+131166,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,34.1
+131167,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,21.1
+131168,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,20.1
+131169,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,17.1
+131170,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,11.7
+131262,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,122.3
+131263,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,55.5
+131264,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,59.9
+131265,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,26
+131266,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,29.6
+131310,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,89.6
+131311,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,47.8
+131312,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,43.8
+131313,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,23.5
+131314,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,28.4
+131358,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2005-2007,2005-01-01T00:00:00.000,13.4
+131359,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2005-2007,2005-01-01T00:00:00.000,8
+131360,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2005-2007,2005-01-01T00:00:00.000,5.5
+131361,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2005-2007,2005-01-01T00:00:00.000,4.3
+131362,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2005-2007,2005-01-01T00:00:00.000,4.7
+131406,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,67
+131407,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,48.5
+131408,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,45.7
+131409,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,23.1
+131410,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,28.1
+131454,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,128.2
+131455,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,93.1
+131456,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,144.3
+131457,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,74.8
+131458,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,50.5
+131502,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,18.8
+131503,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,20.6
+131504,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,15
+131505,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,15.8
+131506,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,16.3
+131550,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,20.6
+131551,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,13.3
+131552,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,12.6
+131553,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,11.4
+131554,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,14.2
+131598,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,55
+131599,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,50.1
+131600,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,50
+131601,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,40.5
+131602,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,51.7
+151426,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,4.1
+151427,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,5.2
+151428,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,3.8
+151429,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,4.5
+151430,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,7.8
+151474,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,146.7
+151475,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,101
+151476,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,135.7
+151477,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,84.1
+151478,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,67.9
+151522,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,79.8
+151523,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,54
+151524,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,43.2
+151525,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,27
+151526,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,37.9
+151570,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,37.8
+151571,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,20.9
+151572,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,19.9
+151573,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,17
+151574,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,12.5
+151618,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2009-2011,2009-01-01T00:00:00.000,13.7
+151619,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2009-2011,2009-01-01T00:00:00.000,7.6
+151620,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2009-2011,2009-01-01T00:00:00.000,4.9
+151621,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2009-2011,2009-01-01T00:00:00.000,4.2
+151622,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2009-2011,2009-01-01T00:00:00.000,6.8
+151666,643,Traffic density,Million miles,per square mile,Borough,1,Bronx,2005,2005-01-01T00:00:00.000,48.938718
+151667,643,Traffic density,Million miles,per square mile,Borough,2,Brooklyn,2005,2005-01-01T00:00:00.000,55.904141
+151668,643,Traffic density,Million miles,per square mile,Borough,3,Manhattan,2005,2005-01-01T00:00:00.000,108.400728
+151669,643,Traffic density,Million miles,per square mile,Borough,4,Queens,2005,2005-01-01T00:00:00.000,47.720574
+151670,643,Traffic density,Million miles,per square mile,Borough,5,Staten Island,2005,2005-01-01T00:00:00.000,20.788529
+151714,644,Traffic density (cars),Million miles,per square mile,Borough,1,Bronx,2005,2005-01-01T00:00:00.000,45.033245
+151715,644,Traffic density (cars),Million miles,per square mile,Borough,2,Brooklyn,2005,2005-01-01T00:00:00.000,52.777419
+151716,644,Traffic density (cars),Million miles,per square mile,Borough,3,Manhattan,2005,2005-01-01T00:00:00.000,100.798613
+151717,644,Traffic density (cars),Million miles,per square mile,Borough,4,Queens,2005,2005-01-01T00:00:00.000,45.212187
+151718,644,Traffic density (cars),Million miles,per square mile,Borough,5,Staten Island,2005,2005-01-01T00:00:00.000,19.628216
+151762,645,Traffic density (trucks),Million miles,per square mile,Borough,1,Bronx,2005,2005-01-01T00:00:00.000,3.472806
+151763,645,Traffic density (trucks),Million miles,per square mile,Borough,2,Brooklyn,2005,2005-01-01T00:00:00.000,2.795932
+151764,645,Traffic density (trucks),Million miles,per square mile,Borough,3,Manhattan,2005,2005-01-01T00:00:00.000,6.242864
+151765,645,Traffic density (trucks),Million miles,per square mile,Borough,4,Queens,2005,2005-01-01T00:00:00.000,2.238298
+151766,645,Traffic density (trucks),Million miles,per square mile,Borough,5,Staten Island,2005,2005-01-01T00:00:00.000,1.003621
+179268,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,29.29
+179269,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,29.43
+179270,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,38.35
+179271,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2009,2009-01-01T00:00:00.000,27.86
+179272,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,21.63
+179273,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,24.39
+179274,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,27.17
+179275,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,32.17
+179276,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2010,2010-01-01T00:00:00.000,25.02
+179277,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,19.14
+179278,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,28.19
+179279,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,29.66
+179280,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,35.38
+179281,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2011,2011-01-01T00:00:00.000,28.32
+179282,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,23.08
+179283,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,23.48
+179284,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,23.5
+179285,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,30.21
+179286,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2012,2012-01-01T00:00:00.000,22.62
+179287,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,17.93
+179288,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,24.03
+179289,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,25.3
+179290,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,31.61
+179291,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2013,2013-01-01T00:00:00.000,22.84
+179292,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,19.13
+179343,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,20.83
+179344,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,20.14
+179345,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,30.87
+179346,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2009,2009-01-01T00:00:00.000,18.15
+179347,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,13.19
+179348,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,19.42
+179349,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,18.23
+179350,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,28.52
+179351,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2010,2010-01-01T00:00:00.000,17.42
+179352,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,12.03
+179353,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,18.31
+179354,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,18.14
+179355,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,27.72
+179356,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2011,2011-01-01T00:00:00.000,17.04
+179357,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,11.57
+179358,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,17.02
+179359,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,16.27
+179360,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,25.83
+179361,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2012,2012-01-01T00:00:00.000,15.84
+179362,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,10.64
+179363,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,15.91
+179364,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,15.75
+179365,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,24.71
+179366,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2013,2013-01-01T00:00:00.000,15.6
+179367,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,10.01
+179418,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,24.52
+179419,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,24.11
+179420,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,33.89
+179421,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2009,2009-01-01T00:00:00.000,22.19
+179422,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,16.84
+179423,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,22.16
+179424,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,22.7
+179425,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,30.58
+179426,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2010,2010-01-01T00:00:00.000,21.01
+179427,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,15.35
+179428,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,22.73
+179429,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,22.84
+179430,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,30.96
+179431,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2011,2011-01-01T00:00:00.000,21.47
+179432,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,16.17
+179433,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,20.99
+179434,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,20.56
+179435,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,28.74
+179436,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2012,2012-01-01T00:00:00.000,19.41
+179437,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,14.54
+179438,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,19.86
+179439,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,19.92
+179440,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,28.02
+179441,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2013,2013-01-01T00:00:00.000,18.71
+179442,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,13.8
+179493,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,14.08
+179494,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,12.88
+179495,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,15.34
+179496,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2009,2009-01-01T00:00:00.000,12.56
+179497,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,11.82
+179498,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,10.95
+179499,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,9.97
+179500,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,11.98
+179501,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2010,2010-01-01T00:00:00.000,9.38
+179502,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,9.07
+179503,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,13.85
+179504,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,12.62
+179505,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,14.76
+179506,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2011,2011-01-01T00:00:00.000,12.1
+179507,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,11.68
+179508,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,9.93
+179509,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,9.17
+179510,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,11.32
+179511,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2012,2012-01-01T00:00:00.000,8.8
+179512,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,8.42
+179513,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,11.16
+179514,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,10.33
+179515,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,12.83
+179516,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2013,2013-01-01T00:00:00.000,9.9
+179517,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,9.72
+179568,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,10.73
+179569,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,10.92
+179570,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,12.55
+179571,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2009,2009-01-01T00:00:00.000,10.27
+179572,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,10.5
+179573,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,12.12
+179574,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,11.96
+179575,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,13.41
+179576,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2010,2010-01-01T00:00:00.000,11.53
+179577,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,11.43
+179578,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,11.66
+179579,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,11.57
+179580,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,12.86
+179581,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2011,2011-01-01T00:00:00.000,11.23
+179582,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,11.09
+179583,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,10.51
+179584,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,10.42
+179585,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,11.85
+179586,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2012,2012-01-01T00:00:00.000,10.06
+179587,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,9.9
+179588,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,10.44
+179589,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,10.27
+179590,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,11.81
+179591,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2013,2013-01-01T00:00:00.000,10.09
+179592,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,9.32
+179643,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,11.05
+179644,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,10.5
+179645,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,12.63
+179646,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2009,2009-01-01T00:00:00.000,10.05
+179647,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,9.81
+179648,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,10.14
+179649,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,9.69
+179650,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,11.61
+179651,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2010,2010-01-01T00:00:00.000,9.2
+179652,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,8.8
+179653,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,10.82
+179654,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,10.2
+179655,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,11.94
+179656,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2011,2011-01-01T00:00:00.000,9.75
+179657,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,9.44
+179658,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,9.54
+179659,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,9.02
+179660,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,10.92
+179661,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2012,2012-01-01T00:00:00.000,8.63
+179662,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,8.35
+179663,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,9.1
+179664,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,8.7
+179665,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,10.73
+179666,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2013,2013-01-01T00:00:00.000,8.36
+179667,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,7.98
+179809,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,26.8
+179810,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,0.7
+179811,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,6.3
+179812,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,4,Queens,2015,2015-01-01T00:00:00.000,1.4
+179813,640,Boiler emissions (SO2),Tons,per square kilometer,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,0.1
+179857,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,3.7
+179858,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,0.1
+179859,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,0.9
+179860,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,4,Queens,2015,2015-01-01T00:00:00.000,0.2
+179861,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,0
+211360,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,25.87
+211361,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,27.78
+211362,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,32.41
+211363,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2014,2014-01-01T00:00:00.000,26.84
+211364,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,21.79
+211375,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,15.75
+211376,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,14.54
+211377,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,22.69
+211378,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2014,2014-01-01T00:00:00.000,13.66
+211379,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,9.26
+211390,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,19.8
+211391,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,19.95
+211392,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,26.7
+211393,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2014,2014-01-01T00:00:00.000,18.93
+211394,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,14.18
+211405,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,12.5
+211406,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,11.86
+211407,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,14.13
+211408,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2014,2014-01-01T00:00:00.000,11.23
+211409,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,11.78
+211420,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,8.85
+211421,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,8.84
+211422,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,10.27
+211423,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2014,2014-01-01T00:00:00.000,8.23
+211424,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,7.85
+211435,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,9.27
+211436,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,9.09
+211437,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,10.85
+211438,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2014,2014-01-01T00:00:00.000,8.6
+211439,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,8.41
+219965,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2009,2009-01-01T00:00:00.000,25.3
+219966,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,33.16
+219967,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,32.91
+219968,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2012,2012-01-01T00:00:00.000,34.61
+219969,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2013,2013-01-01T00:00:00.000,31.25
+219970,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,31.15
+219971,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2009,2009-01-01T00:00:00.000,26.27
+219972,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,33.83
+219973,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,33.19
+219974,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2012,2012-01-01T00:00:00.000,33.89
+219975,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2013,2013-01-01T00:00:00.000,31.13
+219976,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,31.29
+219977,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2009,2009-01-01T00:00:00.000,20.44
+219978,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,28.21
+219979,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,27.27
+219980,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2012,2012-01-01T00:00:00.000,29.21
+219981,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2013,2013-01-01T00:00:00.000,26.33
+219982,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,27
+219983,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2009,2009-01-01T00:00:00.000,26.85
+219984,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2010,2010-01-01T00:00:00.000,34.07
+219985,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2011,2011-01-01T00:00:00.000,33.72
+219986,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2012,2012-01-01T00:00:00.000,34.5
+219987,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2013,2013-01-01T00:00:00.000,31.6
+219988,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2014,2014-01-01T00:00:00.000,32.43
+219989,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2009,2009-01-01T00:00:00.000,26.72
+219990,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,35.17
+219991,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,34.16
+219992,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2012,2012-01-01T00:00:00.000,33.77
+219993,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2013,2013-01-01T00:00:00.000,31.3
+219994,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,31.41
+315585,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,1.1
+315586,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,1.7
+315587,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,2.1
+315588,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,4,Queens,2011,2011-01-01T00:00:00.000,1.6
+315589,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,1.2
+315633,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,1,Bronx,2011,2011-01-01T00:00:00.000,2
+315634,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2011,2011-01-01T00:00:00.000,2.2
+315635,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2011,2011-01-01T00:00:00.000,2.4
+315636,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,4,Queens,2011,2011-01-01T00:00:00.000,2.1
+315637,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2011,2011-01-01T00:00:00.000,1.8
+333937,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,9.24
+333938,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,9.9
+333939,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,10.21
+333940,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,8.74
+333941,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,9.46
+333942,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,9.03
+333943,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,10.19
+333944,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,10.79
+333945,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,10.93
+333946,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2015,2015-01-01T00:00:00.000,8.35
+333947,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2015,2015-01-01T00:00:00.000,9.21
+333948,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2015,2015-01-01T00:00:00.000,8.89
+333949,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,7.69
+333950,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,8.68
+333951,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,8.39
+336475,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,19.97
+336476,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,15.96
+336477,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,23.92
+336478,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,19.29
+336479,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,14.09
+336480,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,25.26
+336481,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,25.18
+336482,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,21.25
+336483,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,28.69
+336484,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2015,2015-01-01T00:00:00.000,18.51
+336485,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2015,2015-01-01T00:00:00.000,13.47
+336486,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2015,2015-01-01T00:00:00.000,23.93
+336487,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,13.72
+336488,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,8.85
+336489,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,19.75
+338167,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2015,2015-01-01T00:00:00.000,30.39
+338168,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2015,2015-01-01T00:00:00.000,32.48
+338169,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2015,2015-01-01T00:00:00.000,27.77
+338170,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2015,2015-01-01T00:00:00.000,32.36
+338171,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2015,2015-01-01T00:00:00.000,32.59
+410720,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,8.4
+410721,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,8.29
+410722,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,7.75
+410723,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,8.42
+410724,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,8.32
+410725,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,7.76
+410726,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,9.45
+410727,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,9.49
+410728,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,8.97
+410729,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2016,2016-01-01T00:00:00.000,7.59
+410730,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2016,2016-01-01T00:00:00.000,7.75
+410731,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2016,2016-01-01T00:00:00.000,7.17
+410732,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,7.46
+410733,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,7.8
+410734,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,6.84
+411989,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,33.09
+411990,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,33.98
+411991,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,30.3
+411992,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2016,2016-01-01T00:00:00.000,33.98
+411993,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,35.11
+412412,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,22.28
+412413,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,14.92
+412414,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2016,2016-01-01T00:00:00.000,18.42
+412415,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,23.38
+412416,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,13.62
+412417,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2016,2016-01-01T00:00:00.000,18.48
+412418,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,27.51
+412419,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,20.56
+412420,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2016,2016-01-01T00:00:00.000,24.35
+412421,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2016,2016-01-01T00:00:00.000,22.45
+412422,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2016,2016-01-01T00:00:00.000,13.08
+412423,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2016,2016-01-01T00:00:00.000,17.65
+412424,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,18.07
+412425,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,9.17
+412426,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2016,2016-01-01T00:00:00.000,13.47
+518499,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,210.4
+518500,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,104.3
+518501,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,127.2
+518502,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,74
+518503,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,62.5
+518547,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,102.8
+518548,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,58.8
+518549,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,46.5
+518550,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,30.3
+518551,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,37.9
+518595,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,45
+518596,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,21.3
+518597,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,20.6
+518598,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,15.5
+518599,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,12.3
+518643,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,13.4
+518644,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,6.9
+518645,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,4.8
+518646,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,4
+518647,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,5.9
+518691,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,5
+518692,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,5.2
+518693,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,4.2
+518694,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,4.9
+518695,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,7.5
+518739,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,47.28916419
+518740,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,40.96010859
+518741,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,44.02314672
+518742,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,32.76291581
+518743,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,47.84750174
+518787,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,17.97804125
+518788,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,11.53145289
+518789,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,10.94017672
+518790,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,8.683621096
+518791,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,13.5980798
+518835,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,15.4880937
+518836,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,14.80425168
+518837,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,12.26170084
+518838,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,11.06004901
+518839,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,12.39301768
+518883,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,183.6368757
+518884,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,81.78754548
+518885,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,116.6520415
+518886,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,53.18777487
+518887,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,45.43464648
+518931,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2012-2014,2012-01-02T00:00:00.000,83.69968379
+518932,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2012-2014,2012-01-02T00:00:00.000,44.16734968
+518933,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2012-2014,2012-01-02T00:00:00.000,40.83055572
+518934,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2012-2014,2012-01-02T00:00:00.000,20.64349105
+518935,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2012-2014,2012-01-02T00:00:00.000,26.1547676
+547353,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,9.58
+547354,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,7.72
+547355,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,8.3
+547356,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,9.09
+547357,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,7.52
+547358,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,7.94
+547359,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,10.43
+547360,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,8.72
+547361,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,8.96
+547362,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2017,2017-01-01T00:00:00.000,8.78
+547363,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2017,2017-01-01T00:00:00.000,7.19
+547364,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2017,2017-01-01T00:00:00.000,7.95
+547365,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,8.13
+547366,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,6.81
+547367,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,7.07
+549322,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,28.85
+549323,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,30.26
+549324,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,25.33
+549325,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2017,2017-01-01T00:00:00.000,30.83
+549326,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,28.46
+549745,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,14.97
+549746,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,19.35
+549747,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2017,2017-01-01T00:00:00.000,26.37
+549748,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,13.44
+549749,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,18.46
+549750,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2017,2017-01-01T00:00:00.000,24.74
+549751,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,21.33
+549752,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,24.55
+549753,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2017,2017-01-01T00:00:00.000,29.74
+549754,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2017,2017-01-01T00:00:00.000,13.42
+549755,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2017,2017-01-01T00:00:00.000,17.85
+549756,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2017,2017-01-01T00:00:00.000,24.83
+549757,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,9.45
+549758,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,13.37
+549759,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2017,2017-01-01T00:00:00.000,18.72
+602687,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,17.73
+602688,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,13.62
+602689,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,23.57
+602690,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,17.83
+602691,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,12.54
+602692,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,24.01
+602693,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,23.43
+602694,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,19.67
+602695,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,28.62
+602696,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2018,2018-01-01T00:00:00.000,17.18
+602697,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2018,2018-01-01T00:00:00.000,12.52
+602698,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2018,2018-01-01T00:00:00.000,23.47
+602699,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,12.92
+602700,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,8.23
+602701,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,18.92
+605225,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,30.78
+605226,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,30.87
+605227,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,26.98
+605228,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2018,2018-01-01T00:00:00.000,31.46
+605229,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,29.81
+605648,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,7.25
+605649,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,8.61
+605650,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2018,2018-01-01T00:00:00.000,8.28
+605651,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,7.19
+605652,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,8.41
+605653,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2018,2018-01-01T00:00:00.000,8.53
+605654,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,8.46
+605655,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,9.74
+605656,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2018,2018-01-01T00:00:00.000,9.6
+605657,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2018,2018-01-01T00:00:00.000,6.82
+605658,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2018,2018-01-01T00:00:00.000,8.3
+605659,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2018,2018-01-01T00:00:00.000,7.88
+605660,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,6.4
+605661,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,7.53
+605662,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2018,2018-01-01T00:00:00.000,7.79
+628384,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,44.4
+628385,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,38.3
+628386,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,38
+628387,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,31.4
+628388,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,46.9
+628432,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,146.9
+628433,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,62.5
+628434,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,93.5
+628435,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,47.3
+628436,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,33.1
+628480,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,67
+628481,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,34.9
+628482,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,34.8
+628483,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,17.9
+628484,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,20.8
+628528,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,19.6
+628529,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,10.5
+628530,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,9.6
+628531,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,9.6
+628532,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,15
+628576,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,21
+628577,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,18.2
+628578,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,14.6
+628579,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,15.5
+628580,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,17
+628864,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,177.5
+628865,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,87.3
+628866,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,113.3
+628867,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,67.3
+628868,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,52
+628912,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,87.6
+628913,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,51.7
+628914,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,45
+628915,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,27.2
+628916,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,33.9
+628960,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,34.3
+628961,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,16.5
+628962,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,18
+628963,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,11.4
+628964,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,11.2
+629008,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,9.1
+629009,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,3.1
+629010,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,2.8
+629011,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,2.6
+629012,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,3.7
+629152,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,1,Bronx,2015-2017,2015-01-01T00:00:00.000,4.6
+629153,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,2,Brooklyn,2015-2017,2015-01-01T00:00:00.000,5
+629154,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,3,Manhattan,2015-2017,2015-01-01T00:00:00.000,3.9
+629155,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,4,Queens,2015-2017,2015-01-01T00:00:00.000,4.7
+629156,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,5,Staten Island,2015-2017,2015-01-01T00:00:00.000,7.5
+643303,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,16.01
+643304,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,13.14
+643305,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,20.89
+643306,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,16.53
+643307,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,13.4
+643308,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,21.79
+643309,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,21.71
+643310,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,19.7
+643311,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,26.02
+643312,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2019,2019-01-01T00:00:00.000,15.66
+643313,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2019,2019-01-01T00:00:00.000,13.06
+643314,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2019,2019-01-01T00:00:00.000,20.42
+643315,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,11.92
+643316,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,9.84
+643317,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,16.15
+649648,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,6.91
+649649,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,7.99
+649650,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,7.46
+649651,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,6.66
+649652,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,8.19
+649653,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,7.29
+649654,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,8.31
+649655,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,9.44
+649656,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,9.33
+649657,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2019,2019-01-01T00:00:00.000,6.47
+649658,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2019,2019-01-01T00:00:00.000,7.72
+649659,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2019,2019-01-01T00:00:00.000,7.14
+649660,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,5.92
+649661,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,7.38
+649662,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,6.5
+650917,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,29.87
+650918,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,31.07
+650919,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,25.85
+650920,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2019,2019-01-01T00:00:00.000,32.18
+650921,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,29.29
+667027,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,17.1
+667028,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,23.04
+667029,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,13.16
+667033,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,16
+667034,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,25.56
+667035,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,10.82
+667039,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,20.54
+667040,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,29.31
+667041,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,15.97
+667045,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2020,2020-01-01T00:00:00.000,14.82
+667046,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2020,2020-01-01T00:00:00.000,22.86
+667047,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2020,2020-01-01T00:00:00.000,10
+667051,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,11.63
+667052,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,17.87
+667053,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,7.83
+669839,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,6.58
+669840,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,6.66
+669841,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,5.54
+669842,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2020,2020-01-01T00:00:00.000,6.87
+669843,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2020,2020-01-01T00:00:00.000,7.55
+669844,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2020,2020-01-01T00:00:00.000,6.06
+669845,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,7.8
+669846,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,9.13
+669847,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,7.16
+669848,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,6.94
+669849,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,7.62
+669850,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,6.12
+669851,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,7.24
+669852,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,7.02
+669853,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,6.11
+670980,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2020,2020-01-01T00:00:00.000,28.61
+670981,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2020,2020-01-01T00:00:00.000,30.52
+670982,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2020,2020-01-01T00:00:00.000,28.77
+670983,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2020,2020-01-01T00:00:00.000,29.69
+670984,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2020,2020-01-01T00:00:00.000,30.85
+740878,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,19.91634153
+740879,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,12.82602654
+740880,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,16.54096158
+740881,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,22.73678664
+740882,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,11.46463917
+740883,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,16.68091536
+740884,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,23.67404351
+740885,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,16.36850296
+740886,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,19.96942812
+740887,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2021,2021-01-01T00:00:00.000,20.73316681
+740888,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2021,2021-01-01T00:00:00.000,11.0058459
+740889,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2021,2021-01-01T00:00:00.000,15.46265071
+740890,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,18.72074056
+740891,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,7.715126299
+740892,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,12.84495181
+742147,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,6.56557709
+742148,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,8.64081859
+742149,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,6.644257031
+742150,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,6.886463032
+742151,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,8.490756288
+742152,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,6.6345102
+742153,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,7.462985659
+742154,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,9.364910777
+742155,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,7.406968016
+742156,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2021,2021-01-01T00:00:00.000,6.678513402
+742157,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2021,2021-01-01T00:00:00.000,8.135956297
+742158,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2021,2021-01-01T00:00:00.000,6.477947053
+742159,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,6.511465052
+742160,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,7.882400248
+742161,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,6.152014512
+743727,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2021,2021-01-01T00:00:00.000,29.53324725
+743728,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2021,2021-01-01T00:00:00.000,30.93718378
+743729,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2021,2021-01-01T00:00:00.000,27.85870965
+743730,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2021,2021-01-01T00:00:00.000,30.46097144
+743731,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2021,2021-01-01T00:00:00.000,29.84281447
+799857,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,0.935807
+799858,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,0.911667
+799859,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,0.898073
+799860,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,4,Queens,2014,2014-01-01T00:00:00.000,0.835838
+799861,646,Outdoor Air Toxics - Benzene,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,0.618483
+799863,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,1,Bronx,2014,2014-01-01T00:00:00.000,1.60848
+799864,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,2,Brooklyn,2014,2014-01-01T00:00:00.000,1.550691
+799865,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,3,Manhattan,2014,2014-01-01T00:00:00.000,1.502881
+799866,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,4,Queens,2014,2014-01-01T00:00:00.000,1.428624
+799867,647,Outdoor Air Toxics - Formaldehyde,Annual average concentration,Âµg/m3,Borough,5,Staten Island,2014,2014-01-01T00:00:00.000,1.283186
+816901,643,Traffic density,Million miles,per square mile,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,22.93806
+816902,643,Traffic density,Million miles,per square mile,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,22.554813
+816903,643,Traffic density,Million miles,per square mile,Borough,4,Queens,2019,2019-01-01T00:00:00.000,57.477277
+816904,643,Traffic density,Million miles,per square mile,Borough,4,Queens,2010,2010-01-01T00:00:00.000,62.911767
+816905,643,Traffic density,Million miles,per square mile,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,129.549673
+816906,643,Traffic density,Million miles,per square mile,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,114.675321
+816907,643,Traffic density,Million miles,per square mile,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,66.484843
+816908,643,Traffic density,Million miles,per square mile,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,55.793366
+816909,643,Traffic density,Million miles,per square mile,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,65.957262
+816910,643,Traffic density,Million miles,per square mile,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,59.751255
+816915,644,Traffic density (cars),Million miles,per square mile,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,54.229741
+816916,644,Traffic density (cars),Million miles,per square mile,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,59.274837
+816917,644,Traffic density (cars),Million miles,per square mile,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,52.78988
+816918,644,Traffic density (cars),Million miles,per square mile,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,62.135022
+816919,644,Traffic density (cars),Million miles,per square mile,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,104.200673
+816920,644,Traffic density (cars),Million miles,per square mile,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,116.707054
+816921,644,Traffic density (cars),Million miles,per square mile,Borough,4,Queens,2010,2010-01-01T00:00:00.000,59.89126
+816922,644,Traffic density (cars),Million miles,per square mile,Borough,4,Queens,2019,2019-01-01T00:00:00.000,53.403216
+816923,644,Traffic density (cars),Million miles,per square mile,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,21.150329
+816924,644,Traffic density (cars),Million miles,per square mile,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,20.997978
+817129,645,Traffic density (trucks),Million miles,per square mile,Borough,1,Bronx,2010,2010-01-01T00:00:00.000,4.207102
+817130,645,Traffic density (trucks),Million miles,per square mile,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,5.077953
+817131,645,Traffic density (trucks),Million miles,per square mile,Borough,2,Brooklyn,2010,2010-01-01T00:00:00.000,1.975673
+817132,645,Traffic density (trucks),Million miles,per square mile,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,2.673921
+817133,645,Traffic density (trucks),Million miles,per square mile,Borough,3,Manhattan,2010,2010-01-01T00:00:00.000,5.273241
+817134,645,Traffic density (trucks),Million miles,per square mile,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,7.307251
+817135,645,Traffic density (trucks),Million miles,per square mile,Borough,4,Queens,2010,2010-01-01T00:00:00.000,2.115043
+817136,645,Traffic density (trucks),Million miles,per square mile,Borough,4,Queens,2019,2019-01-01T00:00:00.000,2.786516
+817137,645,Traffic density (trucks),Million miles,per square mile,Borough,5,Staten Island,2010,2010-01-01T00:00:00.000,1.053687
+817138,645,Traffic density (trucks),Million miles,per square mile,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,1.441509
+823327,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,5.178762354
+823328,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,5.831422172
+823329,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,6.061045884
+823330,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2022,2022-01-01T00:00:00.000,5.69532372
+823331,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2022,2022-01-01T00:00:00.000,6.415143517
+823332,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2022,2022-01-01T00:00:00.000,6.681202515
+823333,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,6.964430444
+823334,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,7.483450557
+823335,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,7.860386604
+823336,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,5.806389358
+823337,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,6.342688241
+823338,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,6.865683577
+823339,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,6.101699156
+823340,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,7.094758673
+823341,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,7.265326705
+825798,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,11.24307983
+825799,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,7.847539245
+825800,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,16.4155913
+825801,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2022,2022-01-01T00:00:00.000,14.91358384
+825802,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2022,2022-01-01T00:00:00.000,10.61178834
+825803,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2022,2022-01-01T00:00:00.000,20.07897637
+825804,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,19.05686321
+825805,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,15.44110312
+825806,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,23.43545911
+825807,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,15.42809652
+825808,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,10.73512557
+825809,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,21.19404384
+825810,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,16.00255405
+825811,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,12.20330878
+825812,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,21.75065849
+827144,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2022,2022-01-01T00:00:00.000,35.26349246
+827145,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2022,2022-01-01T00:00:00.000,34.45706382
+827146,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2022,2022-01-01T00:00:00.000,30.17543692
+827147,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2022,2022-01-01T00:00:00.000,34.69230514
+827148,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2022,2022-01-01T00:00:00.000,32.24398188
+827428,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,19
+827429,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,14
+827430,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,28
+827431,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,30
+827432,657,Asthma emergency department visits due to PM2.5,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,52
+827476,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,30
+827477,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,40
+827478,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,71
+827479,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,54
+827480,648,Asthma emergency department visits due to PM2.5,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,108
+827481,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,12
+827482,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,11
+827483,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,9
+827484,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,8
+827485,651,Cardiovascular hospitalizations due to PM2.5 (age 40+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,11
+827572,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,43
+827573,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,27
+827574,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,33
+827575,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,35
+827576,639,Deaths due to PM2.5,Estimated annual rate (age 30+),"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,37
+827577,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,12
+827578,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,7
+827579,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,6
+827580,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,5
+827581,650,Respiratory hospitalizations due to PM2.5 (age 20+),Estimated annual rate,"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,10
+827865,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,74
+827866,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,43
+827867,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,39
+827868,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,22
+827869,659,Asthma emergency department visits due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,28
+828056,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,7
+828057,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,2
+828058,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,2
+828059,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,2
+828060,661,Asthma hospitalizations due to Ozone,Estimated annual rate (age 18+),"per 100,000 adults",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,2
+828152,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,5
+828153,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,5
+828154,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,4
+828155,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,5
+828156,652,Cardiac and respiratory deaths due to Ozone,Estimated annual rate,"per 100,000",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,7
+828344,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,145
+828345,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,74
+828346,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,92
+828347,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,60
+828348,653,Asthma emergency department visits due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,43
+828349,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,1,Bronx,2017-2019,2017-01-01T00:00:00.000,27
+828350,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,2,Brooklyn,2017-2019,2017-01-01T00:00:00.000,14
+828351,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,3,Manhattan,2017-2019,2017-01-01T00:00:00.000,15
+828352,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,4,Queens,2017-2019,2017-01-01T00:00:00.000,10
+828353,655,Asthma hospitalizations due to Ozone,Estimated annual rate (under age 18),"per 100,000 children",Borough,5,Staten Island,2017-2019,2017-01-01T00:00:00.000,10
+874361,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,5.524703991
+874362,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,8.378827675
+874363,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,6.236877639
+874364,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2023,2023-01-01T00:00:00.000,6.054823924
+874365,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2023,2023-01-01T00:00:00.000,8.791795544
+874366,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2023,2023-01-01T00:00:00.000,6.629774049
+874367,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,7.197011273
+874368,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,9.34171697
+874369,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,7.306428575
+874370,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,6.261810134
+874371,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,8.776138037
+874372,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,6.730894136
+874373,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,6.587404142
+874374,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,9.288327562
+874375,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,6.904676852
+876845,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,15.75835985
+876846,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,12.81913123
+876847,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,19.74253268
+876848,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,16.61819734
+876849,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,12.52221569
+876850,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,21.93219192
+876851,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,19.52330736
+876852,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,16.74988488
+876853,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,22.57471752
+876854,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2023,2023-01-01T00:00:00.000,15.47035273
+876855,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2023,2023-01-01T00:00:00.000,11.54967618
+876856,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2023,2023-01-01T00:00:00.000,19.33359424
+876857,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,12.72165158
+876858,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,9.286177253
+876859,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,17.32271341
+878248,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2023,2023-01-01T00:00:00.000,34.99660591
+878249,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2023,2023-01-01T00:00:00.000,36.99164687
+878250,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2023,2023-01-01T00:00:00.000,30.17314447
+878251,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2023,2023-01-01T00:00:00.000,36.81153782
+878252,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2023,2023-01-01T00:00:00.000,33.22314544
+906383,642,Boiler emissions (NOx),Tons,per square kilometer,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,4.261537108
+906384,642,Boiler emissions (NOx),Tons,per square kilometer,Borough,4,Queens,2019,2019-01-01T00:00:00.000,12.70342065
+906385,642,Boiler emissions (NOx),Tons,per square kilometer,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,93.60610038
+906386,642,Boiler emissions (NOx),Tons,per square kilometer,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,21.97036673
+906387,642,Boiler emissions (NOx),Tons,per square kilometer,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,24.66767716
+906388,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,1,Bronx,2019,2019-01-01T00:00:00.000,1.553690917
+906389,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,2,Brooklyn,2019,2019-01-01T00:00:00.000,1.508760786
+906390,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,3,Manhattan,2019,2019-01-01T00:00:00.000,6.127765661
+906391,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,4,Queens,2019,2019-01-01T00:00:00.000,0.851857052
+906392,641,Boiler emissions (PM2.5),Tons,per square kilometer,Borough,5,Staten Island,2019,2019-01-01T00:00:00.000,0.297737113
+979276,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,5.947070414
+979277,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,4,Queens,2024,2024-01-01T00:00:00.000,5.945005842
+979278,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,7.712711937
+979279,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,6.44440309
+979280,1425,Fine particles (PM 2.5),Annual mean,mcg/m3,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,6.394098127
+979281,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,6.301084035
+979282,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,6.057922489
+979419,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,7.308865418
+979420,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,4,Queens,2024,2024-01-01T00:00:00.000,7.492274178
+979421,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,9.553281391
+979422,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,8.112556491
+979423,1426,Fine particles (PM 2.5),Summer mean,mcg/m3,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,8.223389898
+979461,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,7.237969019
+979462,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,4,Queens,2024,2024-01-01T00:00:00.000,5.62855795
+979463,1427,Fine particles (PM 2.5),Winter mean,mcg/m3,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,5.877945829
+979991,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,14.61768892
+979992,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,14.55374121
+979993,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,18.63149789
+979994,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,4,Queens,2024,2024-01-01T00:00:00.000,13.98528739
+979995,1431,Nitrogen dioxide (NO2),Annual mean,ppb,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,11.89687742
+980175,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,16.24713327
+980176,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,4,Queens,2024,2024-01-01T00:00:00.000,19.59630471
+980177,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,22.4833103
+980178,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,20.43664566
+980179,1433,Nitrogen dioxide (NO2),Winter mean,ppb,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,18.64101031
+980316,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,9.015272242
+980317,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,4,Queens,2024,2024-01-01T00:00:00.000,11.23126987
+980318,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,17.00851792
+980319,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,11.38293514
+980320,1432,Nitrogen dioxide (NO2),Summer mean,ppb,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,12.79574906
+980489,1435,Ozone (O3),Summer mean,ppb,Borough,5,Staten Island,2024,2024-01-01T00:00:00.000,33.44888288
+980490,1435,Ozone (O3),Summer mean,ppb,Borough,4,Queens,2024,2024-01-01T00:00:00.000,34.97566335
+980491,1435,Ozone (O3),Summer mean,ppb,Borough,3,Manhattan,2024,2024-01-01T00:00:00.000,30.4729769
+980492,1435,Ozone (O3),Summer mean,ppb,Borough,2,Brooklyn,2024,2024-01-01T00:00:00.000,34.21422558
+980493,1435,Ozone (O3),Summer mean,ppb,Borough,1,Bronx,2024,2024-01-01T00:00:00.000,33.68310507
