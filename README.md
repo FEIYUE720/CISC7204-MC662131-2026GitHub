@@ -12,11 +12,6 @@ assignment can be inspected on its own.
 | **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | `cisc7204-Assgn01-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
 | **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | `cisc7204-Assgn02-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
 
-## Pair project inside Assignment 02
-
-The Assignment 02 pair proposal, *Breathing Unequal* (NYC PM2.5 across 59 community districts,
-2009–2024), has its own repository: <https://github.com/FEIYUE720/breathing-unequal>
-
 ## Semester project
 
 The semester project is a team study, *Exploring the Correlation Between Temperature and Ozone
