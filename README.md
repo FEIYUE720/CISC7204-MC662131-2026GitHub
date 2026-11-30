@@ -1,36 +1,33 @@
-# CISC7204 — Coursework Repository
+# CISC7204 Completed Notebooks — Suggested Exercises 01–10, Mid-Term & Final
 
-Work for **CISC7204 Data Visualization** (University of Macau, 2026), kept on separate branches so each
-assignment can be inspected on its own.
+Branch `cisc7204-Exercises-MidTerm-Final-MC662131` of
+[`CISC7204-MC662131-2026GitHub`](https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub).
 
-**Student:** MC662131 · Fei Yue (费越 / FEIYUE)
+This branch contains **only the completed Jupyter notebooks (`.ipynb`)** for the Suggested Exercises
+01–10 and the Mid-Term / Final exam submissions. Every notebook is stored with its outputs, so
+results are readable directly in the GitHub viewer. Assignment 01 and Assignment 02 live on their
+own branches; the semester project is in the separate repository
+[`cisc7204-Class_F-Team_01-FinalProject`](https://github.com/FEIYUE720/cisc7204-Class_F-Team_01-FinalProject).
 
-## Where the assignments are
+## Contents (90 notebooks)
 
-| Assignment | Branch | Direct link |
-|---|---|---|
-| **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | `cisc7204-Assgn01-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
-| **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | `cisc7204-Assgn02-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
-| **Suggested Exercises 01–10 + Mid-Term / Final** — practice notebooks, exam answer notebooks/PDFs, screenshots and datasets | `cisc7204-Exercises-MidTerm-Final-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Exercises-MidTerm-Final-MC662131> |
-
-## Semester project
-
-The semester project is a team study, *Exploring the Correlation Between Temperature and Ozone
-Pollution — Hong Kong, 2020–2024* (Class F, Team 01), built from HKO daily maximum temperature and
-EPD air-quality data. The executed notebook, datasets and result figures are published at
-<https://github.com/FEIYUE720/cisc7204-Class_F-Team_01-FinalProject>, and the project is described on
-the portfolio site:
-<https://feiyue720.github.io/data-science-portfolio/#semester-project-is-hotter-weather-really-worse-for-ozone-hong-kong-20202024>
-
-## Portfolio
-
-Website: <https://feiyue720.github.io/data-science-portfolio/>
+| Folder | Notebooks |
+|---|---:|
+| `cisc7204-sugex01-MC662131` | 1 |
+| `cisc7204-sugex02-MC662131` | 28 |
+| `cisc7204-sugex03-MC662131` | 4 |
+| `cisc7204-sugex04-MC662131` | 5 |
+| `cisc7204-sugex05-MC662131` | 10 |
+| `cisc7204-sugex06-MC662131` | 11 |
+| `cisc7204-sugex07-MC662131` | 9 |
+| `cisc7204-sugex08-MC662131` | 6 |
+| `cisc7204-sugex09-MC662131` | 6 |
+| `cisc7204-sugex10-MC662131` | 5 |
+| `Mid-Term/` | 2 (Paper 02, Paper 03) |
+| `Final/` | 3 (Paper 02, Paper 03 Question 01, Question 02) |
 
 ## Notes
 
-- `main` holds only this index; the coursework files live on the branches above, because each
-  submission snapshot was uploaded on its own branch.
-- Every notebook is stored with its outputs, so results are readable directly in the GitHub viewer.
-- Data used by the notebooks is included beside them (or inside the zip packages) so the analyses can be
-  re-run offline.
-- No credentials, personal data or restricted material is stored in this repository.
+- `.ipynb_checkpoints/` auto-save copies are excluded; only the working notebooks are committed.
+- Screenshots, raw datasets, exported HTML/PDF and zip archives are not part of this branch; they
+  remain in the local course folder.
