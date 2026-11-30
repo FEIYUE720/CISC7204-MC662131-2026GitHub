@@ -11,7 +11,7 @@ assignment can be inspected on its own.
 |---|---|---|
 | **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | `cisc7204-Assgn01-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
 | **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | `cisc7204-Assgn02-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
-| **Suggested Exercises 01–10 + Mid-Term / Final** — practice notebooks, exam answer notebooks/PDFs, screenshots and datasets | `cisc7204-Exercises-MidTerm-Final-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Exercises-MidTerm-Final-MC662131> |
+| **Suggested Exercises 01–10 + Mid-Term / Final** — completed Jupyter notebooks only (90 `.ipynb`) | `cisc7204-Exercises-MidTerm-Final-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Exercises-MidTerm-Final-MC662131> |
 
 ## Semester project
 
