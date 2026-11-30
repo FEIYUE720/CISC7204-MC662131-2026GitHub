@@ -16,8 +16,9 @@ assignment can be inspected on its own.
 
 The semester project is a team study, *Exploring the Correlation Between Temperature and Ozone
 Pollution — Hong Kong, 2020–2024* (Class F, Team 01), built from HKO daily maximum temperature and
-EPD air-quality data. Its notebook, cleaned data and figures are published in a separate repository
-and are described on the portfolio site:
+EPD air-quality data. The executed notebook, datasets and result figures are published at
+<https://github.com/FEIYUE720/cisc7204-Class_F-Team_01-FinalProject>, and the project is described on
+the portfolio site:
 <https://feiyue720.github.io/data-science-portfolio/#semester-project-is-hotter-weather-really-worse-for-ozone-hong-kong-20202024>
 
 ## Portfolio
