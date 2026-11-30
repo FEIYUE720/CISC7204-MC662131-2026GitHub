@@ -1,30 +1,28 @@
 # CISC7204 — Coursework Repository
 
-Work for **CISC7204 Data Visualization** (University of Macau, 2026), kept on separate branches so each
-assignment can be inspected on its own.
+Work for **CISC7204 Data Science and Data Visualization** (University of Macau, Fall 2026), kept on
+separate branches so each submission can be inspected on its own.
 
 **Student:** MC662131 · Fei Yue (费越 / FEIYUE)
 
-## Where the assignments are
+## Semester project — primary submission
 
-| Assignment | Branch | Direct link |
+**Exploring the Correlation Between Temperature and Ozone Pollution — A Case Study of Hong Kong
+(2020–2024)**, Class F Team 01. A five-year daily analysis of HKO maximum temperature against EPD
+ozone, NO₂ and PM data: seasonal stratification, 0–3-day lag analysis, a `pygam` GAM and a
+Mann–Whitney U test. The executed notebook, datasets and 11 result figures are in the project
+repository, and the project is presented on the portfolio website.
+
+- **Project repository:** <https://github.com/FEIYUE720/cisc7204-Class_F-Team_01-FinalProject>
+- **Live portfolio website:** <https://feiyue720.github.io/data-science-portfolio/>
+
+## Coursework branches — assignments and practice (bonus)
+
+| Branch | Contents | Direct link |
 |---|---|---|
-| **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | `cisc7204-Assgn01-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
-| **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | `cisc7204-Assgn02-2026-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
-| **Suggested Exercises 01–10 + Mid-Term / Final** — completed Jupyter notebooks only (90 `.ipynb`) | `cisc7204-Exercises-MidTerm-Final-MC662131` | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Exercises-MidTerm-Final-MC662131> |
-
-## Semester project
-
-The semester project is a team study, *Exploring the Correlation Between Temperature and Ozone
-Pollution — Hong Kong, 2020–2024* (Class F, Team 01), built from HKO daily maximum temperature and
-EPD air-quality data. The executed notebook, datasets and result figures are published at
-<https://github.com/FEIYUE720/cisc7204-Class_F-Team_01-FinalProject>, and the project is described on
-the portfolio site:
-<https://feiyue720.github.io/data-science-portfolio/#semester-project-is-hotter-weather-really-worse-for-ozone-hong-kong-20202024>
-
-## Portfolio
-
-Website: <https://feiyue720.github.io/data-science-portfolio/>
+| `cisc7204-Assgn01-2026-MC662131` | **Assignment 01** — data analysis fundamentals (12 notebooks, EV self-chosen analysis, proposal) | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn01-2026-MC662131> |
+| `cisc7204-Assgn02-2026-MC662131` | **Assignment 02** — data visualization (Matplotlib, Seaborn, Folium, four Dash dashboards) | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Assgn02-2026-MC662131> |
+| `cisc7204-Exercises-MidTerm-Final-MC662131` | **Suggested Exercises 01–10 + Mid-Term / Final** — completed Jupyter notebooks only (90 `.ipynb`) | <https://github.com/FEIYUE720/CISC7204-MC662131-2026GitHub/tree/cisc7204-Exercises-MidTerm-Final-MC662131> |
 
 ## Notes
 
